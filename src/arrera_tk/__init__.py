@@ -17,6 +17,7 @@ from .utils import (
 from .placement_Tool_Kit_internet import placement_Tool_Kit_internet
 from .aImage import aImage
 from .aLabel import aLabel
+from .aLabelmage import aLabelImage
 from .aButton import aButton
 from .aCheckBox import aCheckBox
 from .aRadioButton import aRadioButton

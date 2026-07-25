@@ -1,5 +1,6 @@
 from tkinter import messagebox
 from arrera_tk import *
+from arrera_tk import aLabelImage
 
 class arreratk_demo(aTk):
     def __init__(self,theme:str="defaut"):
@@ -75,6 +76,9 @@ class arreratk_demo(aTk):
                       linkWeb="www.arrera-software.fr",
                       linkSource="www.arrera-software.fr")
                 ).grid(row=6, column=1, columnspan=2, padx=10, pady=10, sticky="ew")
+        
+        # Ligne 7 : aLabelImage
+        aLabelImage(grid_container, text="aLabelImage Widget", path_img_light="test-image/placeholder.png", widht_img=50, height_img=50).grid(row=7, column=0, columnspan=3, padx=10, pady=10, sticky="ew")
 
 
     def __open_top_level(self):
