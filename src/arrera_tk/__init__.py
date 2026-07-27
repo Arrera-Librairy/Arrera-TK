@@ -36,6 +36,7 @@ from .aBackgroundImage import aBackgroundImage
 from .aTk import aTk, list_theme
 from .aTopLevel import aTopLevel
 from .windows_about import windows_about
+from .aDateSelector import aDateSelector
 from .keyboad_manager import keyboad_manager
 from .theme import *
 
@@ -68,6 +69,7 @@ __all__ = [
     "aBackgroundImage",
     "aTk",
     "aTopLevel",
+    "aDateSelector",
     "windows_about",
     "keyboad_manager",
     "theme_defaut",

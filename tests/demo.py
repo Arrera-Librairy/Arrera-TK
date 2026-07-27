@@ -80,6 +80,9 @@ class arreratk_demo(aTk):
         # Ligne 7 : aLabelImage
         aLabelImage(grid_container, text="aLabelImage Widget", path_img_light="test-image/placeholder.png", widht_img=50, height_img=50).grid(row=7, column=0, columnspan=3, padx=10, pady=10, sticky="ew")
 
+        # Ligne 8 : aDateSelector
+        aDateSelector(grid_container).grid(row=8, column=0, columnspan=3, padx=10, pady=10)
+        aDateSelector(grid_container,month_format="letter").grid(row=9, column=0, columnspan=3, padx=10, pady=10)
 
     def __open_top_level(self):
         top = aTopLevel()
