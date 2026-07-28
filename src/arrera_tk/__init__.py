@@ -39,6 +39,7 @@ from .windows_about import windows_about
 from .aDateSelector import aDateSelector
 from .keyboad_manager import keyboad_manager
 from .theme import *
+from tkinter import END
 
 __all__ = [
     "VERSIONARRERATK",
@@ -83,5 +84,6 @@ __all__ = [
     "theme_orange",
     "theme_rose",
     "theme_rouge",
-    "list_theme"
+    "list_theme",
+    "END"
 ]
