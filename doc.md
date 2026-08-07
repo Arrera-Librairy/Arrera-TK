@@ -8,7 +8,9 @@
 
 ## Installation
 
-*(To be completed)*
+```bash
+pip install arrera-tk
+```
 
 ## Widgets
 
@@ -80,6 +82,25 @@ An image widget that supports light and dark modes.
 - `height`: Image height.
 - `path_light`: Path to the image file (used in light mode, and dark mode if `path_dark` is not provided).
 - `path_dark`: Path to the image file used in dark mode.
+
+---
+
+### `aLabelImage`
+A widget that combines an image and a text label side by side.
+
+**Initialization:**
+`aLabelImage(master, text: str = "Arrera Label", path_img_light: str = "", path_img_dark: str = "", police_size: int = 0, widht_img: int = 15, height_img: int = 15, **kwargs)`
+- `master`: The parent widget.
+- `text`: Text to display.
+- `path_img_light`: Path to light mode image.
+- `path_img_dark`: Path to dark mode image.
+- `police_size`: Font size for the text.
+- `widht_img`: Image width.
+- `height_img`: Image height.
+
+**Methods:**
+- `change_text(new_text: str)`: Updates the text.
+- `change_img(path_img_light: str = "", path_img_dark: str = "", widht_img: int = 15, height_img: int = 15)`: Updates the image.
 
 ---
 
@@ -219,6 +240,23 @@ A set of option menus for selecting hours and minutes.
 - `getValueMinute()`: Returns selected minute.
 - `setValueMinute(minute: str)`: Sets minute value.
 - `setValueHour(hour: str)`: Sets hour value.
+
+---
+
+### `aDateSelector`
+A date selector widget with day, month, and year option menus.
+
+**Initialization:**
+`aDateSelector(master, start_year: int = 1900, end_year: int = 2100, month_format: str = "number", bg: str = "", fg: str = "", command=None, **kwargs)`
+- `master`: The parent widget.
+- `start_year`: The earliest year available.
+- `end_year`: The latest year available.
+- `month_format`: `"number"` (e.g. 01 to 12) or `"letter"` (e.g. January).
+- `command`: Callback function triggered on date change.
+
+**Methods:**
+- `get_date()`: Returns the selected date as a string (YYYY-MM-DD).
+- `get_date_dict()`: Returns the selected date as a dictionary (`{"day": int, "month": int, "year": int}`).
 
 ---
 

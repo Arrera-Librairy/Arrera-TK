@@ -73,6 +73,8 @@ from arrera_tk import aTk, aButton, aLabel
 *   **aHourPickers**: Hour and minute selector.
 *   **aSwicht**: On/off switch.
 *   **aImage**: Widget to display images, with support for light and dark themes.
+*   **aDateSelector**: Date selector (day, month, year).
+*   **aLabelImage**: Label with an image and text.
 
 ### Containers (Frames)
 
