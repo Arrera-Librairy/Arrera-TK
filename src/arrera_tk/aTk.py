@@ -28,10 +28,9 @@ class aTk(ctk.CTk):
 
     def __init__(self, title: str = "ArreraTK", width: int = 800, height: int = 600, resizable: bool = False,
                  icon: str = "", theme: str = "defaut", **kwargs):
-        super().__init__(**kwargs)
         ctk.set_appearance_mode("System")
-        
         self.__apply_theme(theme)
+        super().__init__(**kwargs)
 
         self.geometry(f"{width}x{height}")
         self.title(title)

@@ -7,20 +7,30 @@ class aOptionMenu(placement_Tool_Kit_internet, ctk.CTkOptionMenu):
                  **kwargs):
         self.__var = StringVar()
 
-        super().__init__(master, values=value, variable=self.__var,width=width, **kwargs)
-
         if bg != "":
-            self.configure(fg_color=bg)
+            kwargs["fg_color"] = bg
 
         if fg != "":
-            self.configure(text_color=fg)
+            kwargs["text_color"] = fg
 
-        self.configure(font=("Roboto", police_size, "bold"))
+        kwargs["font"] = ("Roboto", police_size, "bold")
 
-        self.__var.set(value[0])
+        super().__init__(master, values=value, variable=self.__var, width=width, **kwargs)
+
+        if value:
+            self.__var.set(value[0])
+        else:
+            self.__var.set("")
 
     def getValue(self):
         return self.__var.get()
+
+    def setValues(self, values: list):
+        self.configure(values=values)
+        if values:
+            self.__var.set(values[0])
+        else:
+            self.__var.set("")
 
     def changeColor(self, bg: str = "", fg: str = ""):
         if bg != "":
